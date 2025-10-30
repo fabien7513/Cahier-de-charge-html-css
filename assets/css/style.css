@@ -1,0 +1,209 @@
+body {
+    background-color: rgb(91, 232, 232);
+    margin: 0;
+
+}
+
+header {
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.left {
+    flex-direction: center;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+    color: black;
+    text-decoration: none;
+    padding: 0;
+
+}
+
+
+.menu a {
+    color: #011307;
+    background-color: #c8da67;
+    transition: all 0.5s ease-out;
+    font-size: 30px;
+    text-decoration: none;
+    transition: all 0.5s ease;
+
+}
+
+.menu a:hover {
+    background-color: white;
+}
+
+
+
+
+.Télécharger {
+    border: solid 1px rgb(15, 50, 208);
+    border-radius: 30px;
+    justify-content: right;
+    padding: 2%;
+    width: fit-content;
+    margin: auto;
+
+
+}
+
+
+
+h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    color: rgb(9, 103, 50);
+    text-decoration: underline;
+
+}
+
+
+
+
+.title {
+    text-align: center;
+    padding: 5%;
+}
+
+.title p {
+    font-size: 20px;
+}
+
+.article-container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    gap: 60px;
+}
+
+.article-container article {
+    flex: 1
+}
+
+.article-container img {
+    width: 100px;
+    height: 100px;
+}
+
+.article-container p {
+    color: rgb(22, 55, 7)
+}
+
+.art-equipe {
+    text-align: center;
+    border: solid black;
+    background-color: white;
+    color: black;
+}
+
+
+.art-equipe ul {
+
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.art-equipe h2 {
+    color: rgb(17, 105, 178);
+    padding: 2%;
+    width: fit-content;
+    margin: auto;
+    border: 1rem solid;
+    display: flex;
+    
+    justify-content: center;
+    align-items:flex-end;
+
+}
+
+.personne {
+    display: flex;
+    justify-content: space-around;
+}
+
+
+h3 {
+    font-size: 20px;
+
+
+}
+
+.entoure {
+    border: solid 1px rgb(15, 50, 208);
+    border-radius: 30px;
+
+    background-color: #e7ead4;
+    transition: all 0.5s ease-out;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 0.5s ease;
+
+}
+
+
+.tableau {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+.Miseenpage {
+    display: flex;
+    justify-content: right;
+
+}
+
+
+.fin {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 2%;
+
+
+
+}
+
+.fin img {
+
+    width: 40px;
+    height: 40px;
+}
+
+
+
+@media screen and (max-width:768px) {
+    .title {
+        flex-direction: column;
+    }
+
+    .article-container {
+        flex-direction: column;
+
+    }
+
+
+}
+
+@media screen and (max-width:990px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header nav ul {
+
+        flex-direction: column;
+        text-align: center;
+
+    }
+}

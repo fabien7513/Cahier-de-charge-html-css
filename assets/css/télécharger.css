@@ -1,0 +1,62 @@
+body {
+    background-color: rgba(1, 18, 18, 0.815);
+    margin: 0;
+
+}
+
+header {
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+   
+}
+
+.left{
+    flex-direction: center;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+    color: black;
+    text-decoration: none;
+    padding: 0;
+
+
+}
+
+
+.menu a {
+  color: #011307;
+  background-color: #9fe741;
+  transition: all 0.5s ease-out;
+  font-size: 30px;
+  text-decoration: none;
+  transition: all 0.5s ease;
+  
+}
+
+.menu a:hover {
+    background-color: white;
+}
+
+
+h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    color: rgb(9, 103, 50);
+    text-decoration: underline;
+
+}
+
+.Télécharger{
+     border: solid 1px rgb(15, 50, 208);
+    border-radius: 30px;
+    justify-content: right;
+    padding: 2%;
+    width: fit-content;
+    margin: auto;
+
+
+}
